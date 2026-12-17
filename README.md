@@ -22,6 +22,20 @@ I'm a Full Stack Developer who owns things end to end: architecture, API design,
 
 <br/>
 
+<img src="assets/label-desk.svg" alt="a day at my desk" height="48" />
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="assets/photos/working.webp" height="230" alt="Tanisha typing on her laptop at her desk" /><br/><sub><b>shipping features</b></sub></td>
+<td align="center"><img src="assets/photos/portrait.webp" height="230" alt="Tanisha smiling at her desk next to her laptop" /><br/><sub><b>coffee, code, repeat</b></sub></td>
+<td align="center"><img src="assets/photos/call.webp" height="230" alt="Tanisha on a phone call at her desk" /><br/><sub><b>client calls, too</b></sub></td>
+</tr>
+</table>
+</div>
+
+<br/>
+
 <img src="assets/label-stack.svg" alt="stack" height="48" />
 
 | | |
@@ -51,16 +65,6 @@ I'm a Full Stack Developer who owns things end to end: architecture, API design,
 > **Runner-up**, Hackwave 3.0 (national-level hackathon)
 >
 > **Top 90 of 5,000+**, Web Dev Battle hosted by IIT BHU
-
-<br/>
-
-<img src="assets/label-activity.svg" alt="github activity" height="48" />
-
-<div align="center">
-
-<img width="95%" src="https://ghchart.rshah.org/0F7B6C/Tanisha-codess" alt="contribution graph" />
-
-</div>
 
 <br/>
 
